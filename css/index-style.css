@@ -1,0 +1,127 @@
+/* Base page styling: establish the clean Iron Man color palette and readable typography. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 48px 5%;
+    background-color: #f7f7f5;
+    color: #171717;
+    font-family: "Aptos", "Segoe UI", Arial, sans-serif;
+}
+
+/* Main content layout: use a three-column grid for the movie sections. */
+header {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(24px, 7vw, 82px);
+    row-gap: 22px;
+    width: 100%;
+    max-width: 1120px;
+    align-items: start;
+}
+
+/* Page title: center it above all three movie columns. */
+h1 {
+    grid-column: 1 / -1;
+    margin: 0 0 72px;
+    color: #171717;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+
+/* Movie headings: align each heading over its matching poster. */
+h2:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+h2:nth-of-type(2) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+h2:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+h2 {
+    margin: 0;
+    color: #a61920;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Movie images: give all three posters the same portrait size and crop. */
+img:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+img:nth-of-type(2) {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+img:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 0.71;
+    justify-self: center;
+    object-fit: cover;
+    background-color: #d2d2d2;
+}
+
+/* Movie page links: keep navigation visible beneath each poster with a gold accent. */
+a:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+a:nth-of-type(2) {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+a:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 4;
+}
+
+a {
+    justify-self: center;
+    color: #171717;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration-color: #c69a28;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+    transition: color 160ms ease;
+}
+
+a:hover,
+a:focus-visible {
+    color: #a61920;
+}
+
+/* Movie summaries: place each description below its corresponding movie link. */
+p:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 5;
+}

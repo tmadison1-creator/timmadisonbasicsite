@@ -1,0 +1,96 @@
+/* Iron Man 1 Review — minimalist maroon and gold theme */
+
+/* Base page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 24px 64px;
+    background-color: #fbfaf8;
+    color: #292323;
+    font-family: "Aptos", "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* Main content area */
+header {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding-top: 54px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Page title */
+h1 {
+    margin: 0 0 48px;
+    color: #651f32;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    text-align: center;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 76px;
+    height: 3px;
+    margin: 18px auto 0;
+    background-color: #c6a04a;
+}
+
+/* Main Iron Man image */
+header img {
+    display: block;
+    width: min(100%, 680px);
+    height: auto;
+    max-height: 390px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: 0 auto 54px;
+    border: 4px solid #e4d5b5;
+    box-shadow: 0 12px 28px rgba(48, 25, 30, 0.12);
+    background-color: #dedbd7;
+}
+
+/* Movie review text */
+header p {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 8px;
+    color: #3d3737;
+    font-size: 1.12rem;
+    line-height: 1.9;
+    text-align: left;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    body {
+        padding: 0 18px 40px;
+    }
+
+    header {
+        padding-top: 36px;
+    }
+
+    h1 {
+        margin-bottom: 32px;
+    }
+
+    header img {
+        margin-bottom: 34px;
+    }
+
+    header p {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+}
